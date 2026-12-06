@@ -1,8 +1,8 @@
-# Last Signal
+# Out of Range
 
 **One island. One survivor. One last chance to be heard.**
 
-*Last Signal* is a single-player, offline survival-adventure game made in **Unreal Engine 5.8** for **GAMORA – Gaming Buildathon & Interactive Expo** (SESA × IEEE Student Branch, University of Kelaniya).
+*Out of Range* is a single-player, offline survival-adventure game made in **Unreal Engine 5.8** for **GAMORA – Gaming Buildathon & Interactive Expo** (SESA × IEEE Student Branch, University of Kelaniya), built on the official GAMORA game topic **"Last Signal"**.
 
 Your jet goes down over a remote island. You survive the crash, but the island's old radio is broken and nobody knows you're alive. To get home you have to cross the island, find the radio's missing parts, repair it, and send a rescue signal before it's too late.
 
@@ -62,7 +62,7 @@ The packaged game and the full Unreal project are too large for GitHub. They're 
 ### Running the macOS build
 
 1. Download and unzip the build.
-2. Right-click `Last Signal.app` and choose **Open**. You only need to do this the first time, to get past Gatekeeper.
+2. Right-click `Out_of_Range.app` and choose **Open**. You only need to do this the first time, to get past Gatekeeper.
 3. Requirements: a Mac that can run Unreal Engine 5 games, with 8 GB RAM or more.
 
 ## Built with
@@ -99,4 +99,4 @@ As GAMORA's AI Tool Policy requires: the team used an AI coding assistant (Claud
 
 ---
 
-*Last Signal – Will your signal reach the outside world?*
+*Out of Range – Will your signal reach the outside world?*
