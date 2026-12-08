@@ -2,47 +2,43 @@
 
 **One island. One survivor. One last chance to be heard.**
 
-*Out of Range* is a single-player, offline survival-adventure game made in **Unreal Engine 5.8** for **GAMORA – Gaming Buildathon & Interactive Expo** (SESA × IEEE Student Branch, University of Kelaniya), built on the official GAMORA game topic **"Last Signal"**.
+*Out of Range* is a single-player, offline first-person survival-shooter made in **Unreal Engine 5.8** for **GAMORA – Gaming Buildathon & Interactive Expo** (SESA × IEEE Student Branch, University of Kelaniya), built on the official GAMORA game topic **"Last Signal"**.
 
-Your jet goes down over a remote island. You survive the crash, but the island's old radio is broken and nobody knows you're alive. To get home you have to cross the island, find the radio's missing parts, repair it, and send a rescue signal before it's too late.
+Your fighter jet goes down over a remote island. Every tower is dead and you are out of range of everyone. A salvaged recon drone, **KITE**, wakes beside the wreck and becomes your only voice. To call a rescue you must repair the island's Military Radio with three parts: a **fuse** packed in a wooden supply crate, a coil of **power cable**, and a **battery**. The battery's signal comes from inside an overgrown robotics factory where the old security robots still shoot on sight.
 
 ![Crash site start](screenshots/01_crash_site_start.jpg)
 
 ## Gameplay flow
 
-1. **Arrival.** A cinematic shows your jet crashing into the island's mountainside. You parachute down and start next to the wreck.
-2. **Explore.** Follow the minimap from the crash site down through the forest to the old pavilion on the lake.
-3. **Collect.** Find the three missing radio parts. They're spread across the island and shown as yellow markers on the minimap:
-   - **Radio Battery**, halfway along the path from the crash site
-   - **Fuse Crate**, out on the east fields
-   - **Power Cable**, across the lake to the north
-4. **Repair.** Bring all three parts back to the radio inside the pavilion (green marker) to repair it.
-5. **Transmit.** Press **E** at the radio to send a MAYDAY. A rescue helicopter flies in and lands on the field. You run to it, climb aboard and fly home.
-
-An on-screen objective bar always tells you what to do next and how many parts you have.
+1. **Crash.** A cinematic shows the jet going down. You wake beside the wreck and KITE briefs you.
+2. **Explore.** The objective becomes *Find the radio parts (0/3)*. A waypoint always points to the nearest part.
+3. **The gorge.** A river gorge cuts the island. The official Bridge is the only dry crossing, and the current below drains your health. Crossing it saves a checkpoint.
+4. **The factory.** Stealth or fight through the security robots to reach the battery room.
+5. **Restore the signal.** Return to the radio with all three parts and press **E** to transmit.
+6. **Rescue.** A helicopter lands, you board, and the *Signal Received* screen shows your time, kills, deaths and accuracy.
 
 ![Objective HUD and minimap](screenshots/02_pavilion_objective_hud.jpg)
 
 ## Controls
 
-| Action | Key |
-|---|---|
-| Move | W A S D |
-| Look | Mouse |
-| Jump | Space |
-| Collect a radio part | Walk into it |
-| Repair the radio | Walk up to the radio with all 3 parts |
-| Call the rescue helicopter | **E** (at the repaired radio) |
+| Action | Keyboard / mouse | Gamepad |
+|---|---|---|
+| Move / look | W A S D / Mouse | Left stick / Right stick |
+| Sprint / jump | Shift / Space | - / A |
+| Interact, use radio | E | - |
+| Fire / aim down sights | Left mouse / Right mouse | RT / LT |
+| Reload | R | X |
+| KITE ping (mark nearby hostiles) | F | Y |
+| Pause menu | Esc or P | Menu |
 
 ## Features
 
-- **Explorable island.** A mountain-ringed island with forest, a lake, stone paths and a traditional pavilion. You can walk the whole route from the crash to the rescue field.
-- **Rotating minimap.** It turns with your heading and shows yellow markers for parts and a green marker for the radio. Parts that are off the map show on its edge, pointing the way.
-- **Objective system.** Live objective text and on-screen messages at every stage (collect → return → repair → press E → rescue).
-- **Cinematics.** An arrival crash sequence and a rescue sequence. In the rescue, a stand-in for the player runs to the landed helicopter and boards it.
-- **Character animation.** The player's MetaHuman body follows the animated mannequin's pose, so the feet plant properly instead of sliding.
-
-**In development:** hostile AI robots with shooting combat, a pistol, a companion drone with custom AI, difficulty settings, a main menu, pause and win screens, and a larger island.
+- **First-person pistol combat** with hitscan, headshots, recoil, aim down sights, reload and ammo reserve.
+- **Robot AI** built as a hand-written state machine (Patrol, Investigate, Combat, Search) with vision, hearing and squad call-outs.
+- **KITE drone companion** that follows you, spots enemies, pings and gives objective guidance.
+- **Three difficulties** (Recruit, Survivor, Veteran), checkpoints, retry on death, settings, pause menu and a results screen.
+- **Cinematics** for the arrival crash and the rescue, with a MetaHuman player character.
+- **Gameplay written in C++** on top of the Unreal first-person template, with editor Python scripts that rebuild the level reproducibly.
 
 ## Screenshots
 
@@ -53,49 +49,59 @@ An on-screen objective bar always tells you what to do next and how many parts y
 
 ## Downloads
 
-The packaged game and the full Unreal project are too large for GitHub. They're on Google Drive:
+The packaged game and the full Unreal project are too large for GitHub. They are in the team's shared Google Drive folder:
 
-- **Playable build (macOS):** *link coming soon*
-- **Full Unreal Engine 5.8 project:** *link coming soon*
-- **Gameplay video (5 min):** *link coming soon*
+- **Everything (Drive folder):** https://drive.google.com/drive/folders/10ykxvab6ndiYtmdQppl9SDXWSN31BcCp?usp=sharing
+- **Playable build (macOS, Apple Silicon):** https://drive.google.com/drive/folders/17HSpTyEq1sRYN-Ul8Vm8AjlgTPdx8OK_?usp=sharing
+- **Gameplay video:** https://drive.google.com/drive/folders/13bNttEYpAtp8kbsvpMjmrGAkaz8YoKxv?usp=sharing
+- **Supporting document:** https://drive.google.com/drive/folders/1GvPTgPVJln23AcRDCFcAKY2mXwplve0y?usp=sharing
+- **Full Unreal Engine 5.8 project:** https://drive.google.com/drive/folders/1MRlbyv16GdOTn0xP3DVkdRB5eKDUJwlr?usp=sharing
 
 ### Running the macOS build
 
-1. Download and unzip the build.
-2. Right-click `Out_of_Range.app` and choose **Open**. You only need to do this the first time, to get past Gatekeeper.
-3. Requirements: a Mac that can run Unreal Engine 5 games, with 8 GB RAM or more.
+1. Download and unzip `OutOfRange_Mac.zip`.
+2. Right-click `Out_of_Range.app` and choose **Open**. You only need to do this the first time, because the build is not notarised.
+3. Recommended: Apple M1 or newer, 16 GB RAM, about 12 GB free disk space.
 
 ## Built with
 
-- Unreal Engine 5.8 (Blueprints, Sequencer, Enhanced Input, MetaHuman)
-- First-person template character with a MetaHuman (chuuti) body
+- Unreal Engine 5.8 (C++, UMG, Sequencer, Enhanced Input, MetaHuman)
+- First-person template character with a MetaHuman (pilot) body
 
 ## Asset credits
 
 **Organizer-provided assets (GAMORA official pack):**
-- Military Radio by DTry (Fab Standard, Personal): the damaged radio objective
+- Military Radio by DTry (Fab Standard, Personal): the radio objective
 - Power Cable by Quixel Megascans (Fab Standard): radio part
-- Wooden Crate Low-poly PBR by Max3d (Fab Standard): fuse crate radio part
-- "Bridge" by TAK0YT0 on Fab, licensed CC-BY
+- Wooden Crate Low-poly PBR by Max3d (Fab Standard): fuse crate
+- "Bridge" by TAK0YT0 on Fab, licensed CC-BY: the gorge crossing
 
-**Third-party assets:**
-- Seyeonjeong Pavilion environment pack (Fab): island terrain, pavilion, trees and props
-- Jet Fighter Camo Desert (Fab): crashed jet
-- MetaHuman "chuuti" (Epic Games MetaHuman): player body
-- Unreal Engine mannequin and first-person template (Epic Games)
-- Poly Haven textures (CC0)
-- MH-6 style helicopter model: rescue helicopter
+**Self-sourced assets:**
+- KCISA - Yun Seon-do Garden: Seyeonjeong - Korean Heritage Environment, by KCISA (Fab, CC-BY): island terrain, pavilion, vegetation
+- Post-Apocalyptic Factory Overgrown Factory Facility & Vehicles, by Indus North (Fab, Standard License): factory area
+- Pistol M84 | Mesh and Blend, by R21 (Fab, Standard License; special credits to Lidio Maria): player weapon
+- Advanced Companion Drone System, by Kozak Assets (Fab, Standard License): drone art, sounds and effects only; KITE's behaviour is our own C++
+- Jet Fighter (Camo Desert), by Eloy (Fab, CC-BY): crashed jet
+- MH-6 Little Bird Helicopter Animated, by Hephaestus Studio (Fab, Standard License): rescue helicopter
+- Rajdhani font (Indian Type Foundry, SIL Open Font License 1.1): UI text
+- Unreal Engine mannequin, first-person template and MetaHuman (Epic Games)
+
+Fab assets are not redistributed in this repository.
 
 ## AI usage disclosure
 
-As GAMORA's AI Tool Policy requires: the team used an AI coding assistant (Claude Code) to help with Blueprint logic (objective system, pickups, minimap markers, radio interaction), cutscene scripting, level layout tooling and debugging. All design decisions, integration and testing were done and reviewed by the team.
+As GAMORA's AI Tool Policy requires: the team used **Claude** (Anthropic), an AI coding assistant, to help write and debug the C++ gameplay code and the editor Python level scripts, and to draft documentation. All design decisions, asset choices, integration, play-testing and review were done by the team, and all AI-generated code was reviewed, built and tested in Unreal Engine.
 
 ## Team
 
+**Nova Flakes**, Sabaragamuwa University of Sri Lanka.
+
 | Member | Role |
 |---|---|
-| Sachindu Nethmin | Team lead, gameplay and level design |
-| *(add members)* | |
+| Sachindu | Game developer |
+| Chathura | Game developer |
+| Ashan | Game developer |
+| Bimsara | Game developer |
 
 ---
 
