@@ -1,0 +1,32 @@
+KITE        VO_c12c5391  Contact. Marking it.
+KITE        VO_ca9ed2be  Ping out. Hostiles marked.
+KITE        VO_1dcd9403  Ping out. Nothing nearby.
+KITE        VO_01682e51  You're hurt. Field repair, hold still.
+KITE        VO_e6fa2c4f  Your vitals are dropping. Break line of sight and let me patch you up.
+KITE        VO_9be0abc0  You went down. I got your heart going again. Let's try that again, quieter.
+KITE        VO_b73bdce5  They've seen us! Get behind something solid. Aim for the head.
+KITE        VO_61e00baf  The factory is quiet. No more active robots on my scan.
+KITE        VO_bddc416d  That's the fuse. Still sealed. Good.
+KITE        VO_8cd6662d  Power cable. Long enough to reach the transmitter.
+KITE        VO_a3d7cc8a  That's the battery. It still holds a charge.
+KITE        VO_7329c9b6  Closest signal is the fuse. It's packed in a supply crate. Follow my marker.
+KITE        VO_3da76721  Next, the power cable. It's lying out in the open, near the old walls. Follow my marker.
+KITE        VO_d2086a49  Last one, the battery. It's inside the old robot factory, and that place is still guarded.
+KITE        VO_61a08026  Pilot? Pilot, can you hear me? You ejected just before your jet went down.
+KITE        VO_6eb43abf  I'm KITE, your survival drone. I launched from your seat when you punched out.
+KITE        VO_c5a5021e  Your radio didn't survive the crash, and we're out of range of every tower I know. Nobody knows we're here.
+KITE        VO_2f4190b7  Scanning... There's an old military radio station on this island. If we repair it, we can call for help.
+KITE        VO_7ab4c66b  It's missing three parts: a fuse, a power cable and a battery. I'll find them. You go and get them.
+KITE        VO_194370aa  I'm airborne. Follow my marker to each part, and press F if you want me to scan for hostiles.
+KITE        VO_5a450885  That's all three parts. Get back to the radio station and press E to repair it.
+KITE        VO_0ac7d997  Fuse in. Cable connected. Battery online. The transmitter is live. Call it in, pilot.
+PILOT       VO_a48b0883  Mayday, mayday. This is Falcon One, down on an island with no name. Requesting rescue.
+RESCUE 2-1  VO_f801dc8d  Falcon One, this is Rescue 2-1. We have your signal, loud and clear. Inbound now.
+KITE        VO_3cbb3bfa  They heard us. I told you we'd make it.
+RESCUE 2-1  VO_ae64b623  Falcon One, we have eyes on you. Setting down now. Get aboard.
+KITE        VO_167f78b6  Go on, pilot. I'm right behind you.
+KITE        VO_8115828a  River gorge ahead. That old bridge is the only dry way across. The current below would sweep you away.
+KITE        VO_f49d6d4b  We're across. Keep moving, and stay low.
+KITE        VO_fe9e00ec  Heat signatures ahead. That's an old robot factory, half swallowed by the jungle.
+KITE        VO_283268e4  Its security robots are still running. Nobody told them the war ended. They'll shoot on sight.
+KITE        VO_77d9ac2c  The battery is inside. Move slowly, use cover, and I'll mark targets for you.

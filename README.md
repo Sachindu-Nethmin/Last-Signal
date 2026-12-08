@@ -63,6 +63,10 @@ The packaged game and the full Unreal project are too large for GitHub. They are
 2. Right-click `Out_of_Range.app` and choose **Open**. You only need to do this the first time, because the build is not notarised.
 3. Recommended: Apple M1 or newer, 16 GB RAM, about 12 GB free disk space.
 
+## Source code
+
+This repository contains the game's own code only: the C++ module (`Source/Out_of_Range`), the editor Python scripts that build the level (`Tools/`), the project config (`Config/`) and `Out_of_Range.uproject`. Fab and Marketplace content (`Content/`) is **not** included because those licences forbid redistribution. The complete project with all content is in the Drive folder above.
+
 ## Built with
 
 - Unreal Engine 5.8 (C++, UMG, Sequencer, Enhanced Input, MetaHuman)
