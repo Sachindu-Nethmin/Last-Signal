@@ -78,7 +78,7 @@ This repository contains the game's own code only: the C++ module (`Source/Out_o
 - Military Radio by DTry (Fab Standard, Personal): the radio objective
 - Power Cable by Quixel Megascans (Fab Standard): radio part
 - Wooden Crate Low-poly PBR by Max3d (Fab Standard): fuse crate
-- "Bridge" by TAK0YT0 on Fab, licensed CC-BY: the gorge crossing
+- "Bridge" by TAK0YT0 on Fab, licensed CC-BY (https://creativecommons.org/licenses/by/4.0/): the gorge crossing
 
 **Self-sourced assets:**
 - KCISA - Yun Seon-do Garden: Seyeonjeong - Korean Heritage Environment, by KCISA (Fab, CC-BY): island terrain, pavilion, vegetation
@@ -94,7 +94,13 @@ Fab assets are not redistributed in this repository.
 
 ## AI usage disclosure
 
-As GAMORA's AI Tool Policy requires: the team used **Claude** (Anthropic), an AI coding assistant, to help write and debug the C++ gameplay code and the editor Python level scripts, and to draft documentation. All design decisions, asset choices, integration, play-testing and review were done by the team, and all AI-generated code was reviewed, built and tested in Unreal Engine.
+As GAMORA's AI Tool Policy requires, we disclose significant AI use:
+
+- **Claude** (Anthropic), an AI coding assistant, helped write and debug the C++ gameplay code and the editor Python level scripts, and draft documentation.
+- **AI-generated voice audio.** All spoken story lines (KITE the drone, the pilot and the rescue crew) are synthetic speech generated with **Chatterbox** (Resemble AI, open-source, run locally). KITE uses Chatterbox's built-in voice. The pilot and rescue-crew voices were generated from short reference clips recorded from macOS system voices. The lines were written by the team, and the generation scripts are in `Tools/voice/`.
+- No other game assets (models, textures, music) were AI-generated.
+
+All design decisions, asset choices, integration, play-testing and review were done by the team, and all AI-generated code was reviewed, built and tested in Unreal Engine.
 
 ## Team
 
